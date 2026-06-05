@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "fdorantesm-plugins",
+  "description": "Claude Code plugins curated by fdorantesm",
+  "owner": {
+    "name": "fdorantesm"
+  },
+  "plugins": [
+    {
+      "name": "memory",
+      "description": "Continuous memory for Claude Code. Extracts, summarizes, and compresses conversations into tiered daily logs so Claude remembers what you did yesterday.",
+      "author": {
+        "name": "Digital Process Tools"
+      },
+      "category": "productivity",
+      "source": "./plugins/memory",
+      "homepage": "https://github.com/dorant-es/claude-plugins"
+    }
+  ]
+}
